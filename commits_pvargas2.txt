@@ -1,0 +1,23 @@
+commit 921c34e8bbe38de1c9ca8d777f1a96b5128abeef
+Author: Paola Vargas <pvargas2@ncsu.edu>
+Date:   Wed Apr 22 02:36:30 2026 -0400
+
+    updated changes
+
+commit ca45dc6f52bdc278da2ff04bf1c0f8b609c3707e
+Author: Paola Vargas <pvargas2@ncsu.edu>
+Date:   Wed Apr 22 02:22:35 2026 -0400
+
+    updates to my webpage and stylesheet
+
+commit 32169f36598c48541cc8748505f056f4a25bc734
+Author: Paola Vargas <pvargas2@ncsu.edu>
+Date:   Wed Apr 22 00:54:35 2026 -0400
+
+    message
+
+commit 6db1f6f6d88e0284e5e731573a7d50e9bce3ab7d
+Author: pvargas24 <pvargas2@ncsu.edu>
+Date:   Wed Apr 22 00:24:16 2026 -0400
+
+    Initial commit
